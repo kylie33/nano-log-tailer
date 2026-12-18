@@ -1,0 +1,11 @@
+# kylie33 local ignores (2e0cf4)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.mypy_cache/
